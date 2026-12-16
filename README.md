@@ -6,6 +6,8 @@ Website: https://mendboxstudio.com · Updates: https://mendboxstudio.com/updates
 
 ![SkinPress Free cover](marketing/cover/cover_skinpress_free_1280x720.jpg)
 
+[Trailer on YouTube](https://youtu.be/Z08OvM6VFM0)
+
 > **Want bulge, wobble, ripples, all sliders, masks and baking? Get the full SkinPress: [SkinPress on Gumroad](https://mendbox.gumroad.com/l/skinpress)**
 
 ### Free skin dents
