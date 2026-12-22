@@ -86,7 +86,7 @@ Bake a pose or a frame range into shape keys for FBX or glTF export.
 Recommended mesh density is about 50,000 vertices; above about 150,000 fine streaks can show. In close zoom the contact line can look slightly faceted.
 
 ### Requirements
-Blender 4.2 or newer. Tested on macOS and Linux. GPL-3.0-or-later. Disable SkinPress Free before you enable the full SkinPress; the two cannot run together.
+Blender 4.2 or newer. Tested on Windows, macOS and Linux. GPL-3.0-or-later. Disable SkinPress Free before you enable the full SkinPress; the two cannot run together.
 
 ### Manual and support
 Manual: [USER-GUIDE.md](USER-GUIDE.md). Support: support@mendboxstudio.com. Made by Mendbox Studio.
