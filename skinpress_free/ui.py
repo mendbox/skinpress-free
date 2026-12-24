@@ -4,7 +4,7 @@
 """Sidebar panel (3D Viewport > N > SkinPress) for the active mesh."""
 import bpy
 
-from . import const, ops, props, setup
+from . import const, feedback, ops, props, setup, upsell
 
 MAX_ROWS = 12
 
@@ -40,6 +40,7 @@ class SKINPRESS_PT_main(bpy.types.Panel):
     bl_region_type = "UI"
     bl_category = "SkinPress"
 
+    @feedback.below
     def draw(self, context):
         layout = self.layout
         ob = context.active_object
@@ -112,7 +113,11 @@ class SKINPRESS_PT_main(bpy.types.Panel):
         box = layout.box()
         _lines(box, "Free version: dents with fixed settings.", width=30)
         _lines(box, "The full version adds the bulge, all settings, mask, self-press and shape key bake.", width=30)
-        box.operator("wm.url_open", text="Get the Full Version", icon="URL").url = const.STORE_URL
+        upsell.draw_locked(layout, "Locked", "LOCKED",
+                           ("Bulge", "All Dent Settings", "Mask", "Self-Press", "Shape Key Bake"))
+        upsell.draw_full(layout)
 
 
 classes = (SKINPRESS_PT_main,)
+classes = upsell.classes + classes
+

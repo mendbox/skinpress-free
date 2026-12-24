@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "skinpress_free"
-version = "1.0.0"
+version = "1.0.2"
 name = "SkinPress Free - Finger and Strap Dents on Skin"
 tagline = "Free version: live dents with fixed settings"
 maintainer = "Mendbox Studio <support@mendboxstudio.com>"
